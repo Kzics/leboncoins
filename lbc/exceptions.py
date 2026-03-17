@@ -12,3 +12,9 @@ class DatadomeError(RequestError):
 
 class NotFoundError(LBCError):
     """Raised when a user or ad is not found."""
+
+class FlareSolverrError(LBCError):
+    """Raised when FlareSolverr fails to solve a challenge."""
+
+class AllProxiesBlockedError(LBCError):
+    """Raised when all proxies in the pool are in cooldown."""
